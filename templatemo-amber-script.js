@@ -1,9 +1,4 @@
-/* JavaScript Document
-TemplateMo 615 Amber Folio
-https://templatemo.com/tm-615-amber-folio
-*/
 
-// Coverflow Class
 class PhotoCoverflow {
    constructor() {
       this.items = document.querySelectorAll('.coverflow-item');
